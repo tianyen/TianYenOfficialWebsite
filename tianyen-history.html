@@ -77,6 +77,14 @@ html[lang="zh-TW"] .history h2 {
   background: linear-gradient(90deg, #0d0d12f2, #0d0d12b8 40%, #0d0d1226),
     linear-gradient(0deg, #0d0d12af, transparent 54%);
 }
+.history-shade::after {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  inset-block-end: 0;
+  block-size: min(14%, 80px);
+  background: linear-gradient(transparent, var(--ink));
+}
 .history-bottom { margin-block-start: 18px; }
 .history-bottom,
 .is-scrubbing.history .history-bottom {
@@ -126,7 +134,7 @@ html[lang="zh-TW"] .history h2 {
     align-items: start;
     gap: 10px;
     block-size: auto;
-    min-block-size: var(--history-screen-height, 650px);
+    min-block-size: min(var(--history-screen-height, 600px), 600px);
     padding: clamp(12px, 3.6vw, 22px);
   }
   .history-title { font-size: 15px; }
