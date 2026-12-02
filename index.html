@@ -3,6 +3,22 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script id="homepage-reload">
+      if (performance.getEntriesByType('navigation')[0]?.type === 'reload') {
+        const restoration = history.scrollRestoration;
+        history.scrollRestoration = 'manual';
+        if (location.hash) {
+          history.replaceState(history.state, '', location.pathname + location.search);
+        }
+        window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+        window.addEventListener('pageshow', () => {
+          requestAnimationFrame(() => {
+            window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+            history.scrollRestoration = restoration;
+          });
+        }, { once: true });
+      }
+    </script>
     <link rel="icon" href="/assets/tianyen-favicon-96.png" type="image/png" sizes="96x96" />
     <title>天衍互動 TIANYEN｜光影展演與互動案例</title>
     <meta name="description" content="瀏覽天衍互動的真實案例，從建築光雕、沉浸式展演到虛實互動，探索作品的創作概念與現場影片。" />

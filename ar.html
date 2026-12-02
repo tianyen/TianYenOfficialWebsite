@@ -3,6 +3,22 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script id="homepage-reload">
+      if (performance.getEntriesByType('navigation')[0]?.type === 'reload') {
+        const restoration = history.scrollRestoration;
+        history.scrollRestoration = 'manual';
+        if (location.hash) {
+          history.replaceState(history.state, '', location.pathname + location.search);
+        }
+        window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+        window.addEventListener('pageshow', () => {
+          requestAnimationFrame(() => {
+            window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+            history.scrollRestoration = restoration;
+          });
+        }, { once: true });
+      }
+    </script>
     <link rel="icon" href="/assets/tianyen-favicon-96.png" type="image/png" sizes="96x96" />
     <title>TIANYEN | عروض الضوء والإسقاط والتجارب التفاعلية</title>
     <meta name="description" content="اكتشف مشاريع TIANYEN في الإسقاط الضوئي والبيئات الغامرة والتصميم التفاعلي، وتعرّف إلى الأفكار والتقنيات وشاهد أفلام المشاريع." />
