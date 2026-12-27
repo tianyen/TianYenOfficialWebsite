@@ -110,3 +110,22 @@
 @media(max-width:355px){
  #regent:lang(ar) .eyebrow:before{display:none}
 }
+
+/* Source links and multilingual captions in the expanded archive. */
+.index .filters{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:0 clamp(14px,1.5vw,24px)}
+.index .filters a{display:flex;align-items:center;min-height:44px}
+.index .press-meta,.index .press-actions,.index .press-related,.index .press-other{min-inline-size:0;max-inline-size:100%;overflow-wrap:anywhere}
+.index .press-related{column-gap:16px}
+.index .press-actions a:focus-visible{outline:2px solid var(--plum);outline-offset:2px}
+.index .press-credit{text-wrap:pretty}
+#kinmen .pic img{object-position:50% 54%}
+#idea-wall .pic img{object-position:0 44%}
+#wan-ifra .pic img{object-position:50% 72%}
+#knowing .pic img{object-position:50% 40%}
+@media(max-width:650px){
+ .index .row{gap:8px}
+ .index .filters{column-gap:16px}
+ .index .filters a{font-size:15px}
+ .index .press-meta{column-gap:10px}
+ .index .press-meta bdi{font-size:15px}
+}
