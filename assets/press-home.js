@@ -39,13 +39,15 @@
       card.dataset.topic = item.id;
       const image = element('img');
       Object.assign(image, { src: item.image, alt: text.alt || '', loading: 'lazy', width: 1280, height: 720 });
+      const figure = element('figure', '', 'press-home-picture');
+      figure.append(image, element('figcaption', text.credit, 'press-home-credit'));
       const meta = element('div', '', 'press-home-meta');
       const date = element('time', item.date);
       date.dateTime = item.date;
       date.dir = 'ltr';
-      meta.append(element('bdi', text.categoryLabel), date);
+      meta.append(element('bdi', text.media), date);
       const outlets = element('div', '', 'press-home-outlets');
-      const first = sourceLink(item.url, text.media, 'press-home-primary');
+      const first = sourceLink(item.url, locale.cta, 'press-home-primary');
       first.setAttribute('aria-label', text.title + ' — ' + text.media);
       outlets.append(first);
       if (item.id === 'remice' && item.related?.length) {
@@ -54,7 +56,7 @@
       }
       const title = element('h3', text.phrases ? '' : text.title);
       for (const phrase of text.phrases || []) title.append(element('bdi', phrase, 'press-phrase'));
-      card.append(image, meta, title, element('p', text.excerpt), outlets);
+      card.append(figure, meta, title, outlets);
       grid.append(card);
     }
     const all = element('a', locale.all, 'pv-button press-home-all');
