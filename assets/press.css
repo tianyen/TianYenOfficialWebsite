@@ -23,12 +23,12 @@
 .lead[data-category],.card[data-category]{position:relative;isolation:isolate;scroll-margin-top:calc(var(--bar) + 12px)}
 .lead h1,.card h3{text-wrap:balance;overflow-wrap:anywhere}
 .lead p,.card p{text-wrap:pretty}
-#linkou .wrap{padding-block:clamp(36px,4.4vw,78px)}
-#linkou p{margin-block:18px}
-#linkou .heroimage img{object-position:50% 32%}
-#linkou .aside{display:flex;gap:10px;align-items:center;flex-direction:row;flex-wrap:wrap}
-#linkou .go{display:inline-flex;align-items:center;gap:8px;padding:11px 19px;min-height:44px;color:var(--ink);font-size:15px;line-height:1.42}
-#linkou .go:not(:hover){background:var(--lilac)}
+.lead[data-category] .wrap{padding-block:clamp(36px,4.4vw,78px)}
+.lead[data-category] p{margin-block:18px}
+.lead[data-category] .heroimage img{object-position:50% 32%}
+.lead[data-category] .aside{display:flex;gap:10px;align-items:center;flex-direction:row;flex-wrap:wrap}
+.lead[data-category] .go{display:inline-flex;align-items:center;gap:8px;padding:11px 19px;min-height:44px;color:var(--ink);font-size:15px;line-height:1.42}
+.lead[data-category] .go:not(:hover){background:var(--lilac)}
 .press-actions,.press-related{display:flex;flex-wrap:wrap;align-items:center;gap:0 18px}
 .press-actions{margin-block-start:auto;border-top:1px solid var(--rule);width:100%;padding-block-start:4px}
 .press-cta,.press-other{display:inline-flex;align-items:center;min-height:44px;padding:0;margin:0;gap:6px;font-size:14px;line-height:1.5;font-weight:560}
@@ -36,39 +36,39 @@
 .press-other{color:var(--m);position:relative;z-index:2}
 .press-primary:after{content:"";position:absolute;inset:0;z-index:1}
 .press-related a:hover,.press-cta:hover{text-decoration:underline;text-underline-offset:4px}
-#linkou a:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.lead[data-category] a:focus-visible{outline:2px solid #fff;outline-offset:3px}
 .filters{column-gap:clamp(12px,1.55vw,24px)}
 .row h2{flex-shrink:0}
 .index .row{align-items:baseline}
 @media(min-width:651px){
- #linkou :is(.aside,.press-related){max-width:49%}
- #linkou .heroimage:after{background:linear-gradient(90deg,#050507 0%,#050507d4 10%,transparent 38%)}
+ .lead[data-category] :is(.aside,.press-related){max-width:49%}
+ .lead[data-category] .heroimage:after{background:linear-gradient(90deg,#050507 0%,#050507d4 10%,transparent 38%)}
 }
 @media(min-width:1001px){
- #linkou{min-height:min(39vw,740px)}
- #linkou .heroimage{inset:0;inset-inline-start:auto;width:min(57vw,1100px)}
- #linkou p{max-width:min(37vw,480px)}
+ .lead[data-category]{min-height:min(39vw,740px)}
+ .lead[data-category] .heroimage{inset:0;inset-inline-start:auto;width:min(57vw,1100px)}
+ .lead[data-category] p{max-width:min(37vw,480px)}
 }
 @media(max-width:1000px) and (min-width:651px){
- #linkou .heroimage img{object-position:46% center}
- [dir=rtl] #linkou .heroimage img{object-position:54% center}
- #linkou .go{font-size:14px;padding:9px 13px}
+ .lead[data-category] .heroimage img{object-position:46% center}
+ [dir=rtl] .lead[data-category] .heroimage img{object-position:54% center}
+ .lead[data-category] .go{font-size:14px;padding:9px 13px}
 }
 @media(max-width:650px){
- #linkou .wrap{padding-block:0 25px}
- #linkou .heroimage{height:clamp(220px,65vw,380px)}
- #linkou .heroimage img{object-position:50% 24%}
- #linkou .eyebrow{margin-block-end:12px}
- #linkou .go{font-size:14px;padding:9px 14px}
+ .lead[data-category] .wrap{padding-block:0 25px}
+ .lead[data-category] .heroimage{height:clamp(220px,65vw,380px)}
+ .lead[data-category] .heroimage img{object-position:50% 24%}
+ .lead[data-category] .eyebrow{margin-block-end:12px}
+ .lead[data-category] .go{font-size:14px;padding:9px 14px}
  .filters,html:not(:lang(zh)) .filters{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:0 18px}
  .filters a,html:not(:lang(zh)) .filters a{display:flex;align-items:center;min-height:44px;font-size:15px;padding-block:8px}
  .press-actions{gap:0 14px}
 }
 .press-phrase{display:inline-block;max-width:100%}
-#linkou .aside{gap:14px 20px}
-#linkou time{font-size:14px;letter-spacing:.02em;color:#d8d5df}
-#linkou .press-credit{display:block;margin-block-start:16px;font-size:12px;color:#aba5b3}
-#linkou h1:lang(zh) .press-phrase{display:block}
+.lead[data-category] .aside{gap:14px 20px}
+.lead[data-category] time{font-size:14px;letter-spacing:.02em;color:#d8d5df}
+.lead[data-category] .press-credit{display:block;margin-block-start:16px;font-size:12px;color:#aba5b3}
+.lead[data-category] h1:lang(zh) .press-phrase{display:block}
 .card .pic{position:relative}
 .pic .press-credit{position:absolute;inset-inline-end:0;bottom:0;padding:4px 8px;max-width:100%;background:rgb(10 9 16 / 76%);font-size:11px;color:#f8f6fb;line-height:1.45}
 .press-meta{align-items:baseline;gap:5px 13px}
@@ -84,10 +84,29 @@
 #award .pic img{object-position:50% 30%}
 #remice .press-related{gap:0 14px}
 @media (max-width:650px){
- #linkou .aside{gap:10px 14px}
- #linkou time{font-size:13px}
- #linkou h1:lang(zh) .press-phrase{display:inline-block}
- #linkou .press-credit{margin-block-start:12px}
- #linkou .eyebrow{flex-wrap:wrap}
+ .lead[data-category] .aside{gap:10px 14px}
+ .lead[data-category] time{font-size:13px}
+ .lead[data-category] h1:lang(zh) .press-phrase{display:inline-block}
+ .lead[data-category] .press-credit{margin-block-start:12px}
+ .lead[data-category] .eyebrow{flex-wrap:wrap}
 }
 @media (prefers-reduced-motion: reduce){.card:hover img{transform:none}}
+
+/* Regent Taipei's wide projection and the dining tables stay in frame. */
+#regent .heroimage img{object-position:50% 50%}
+#linkou .pic img{object-position:50% 22%}
+@media(min-width:651px){
+ #regent h1:lang(zh){font-size:clamp(28px,4.04vw,66px);line-height:1.3}
+ #regent .heroimage:after{background:linear-gradient(90deg,#050507 0%,#050507c9 9%,transparent 37%)}
+}
+@media(max-width:650px){
+ #regent h1:lang(zh){font-size:clamp(26px,8.25vw,42px);line-height:1.32}
+}
+@media(max-width:650px){
+ #regent .aside{flex-direction:row;align-items:center;gap:10px 14px}
+ #regent:lang(ar) .eyebrow{font-size:clamp(12px,3.4vw,15px);gap:8px}
+ #regent:lang(ar) .eyebrow:before{width:18px}
+}
+@media(max-width:355px){
+ #regent:lang(ar) .eyebrow:before{display:none}
+}

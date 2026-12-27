@@ -2,6 +2,45 @@
 window.TianYenPress = {
   "items": [
     {
+      "category": "biz",
+      "date": "2024-12-13",
+      "image": "/assets/press-regent-editorial.webp",
+      "url": "https://www.cw.com.tw/article/5133223",
+      "featured": true,
+      "translations": {
+        "zh-Hant": {
+          "media": "天下雜誌",
+          "title": "台北晶華酒店，把窗外景色帶進宴會廳",
+          "excerpt": "報導指出，台北晶華酒店宴會廳透過天衍互動提供的環景投影技術，將挑高的窗景延伸至室內。",
+          "categoryLabel": "財經與科技",
+          "alt": "台北晶華酒店宴會桌旁，綠色光影從牆面延伸到天花板",
+          "credit": "圖源／天下雜誌",
+          "phrases": [
+            "台北晶華酒店，",
+            "把窗外景色帶進宴會廳"
+          ]
+        },
+        "en": {
+          "media": "CommonWealth Magazine",
+          "title": "Panoramic projections bring the outdoors into Regent Taipei",
+          "excerpt": "The article notes that the Regent Taipei ballroom used panoramic projection technology provided by TianYen to extend its tall window views indoors.",
+          "categoryLabel": "Business & technology",
+          "alt": "Green light fills the Regent Taipei ballroom above the dining tables",
+          "credit": "Image · CommonWealth Magazine"
+        },
+        "ar": {
+          "media": "CommonWealth Magazine",
+          "title": "إطلالة بانورامية تمتدّ إلى داخل قاعة ريجنت تايبيه",
+          "excerpt": "تشير المادة إلى أن قاعة الولائم في فندق ريجنت تايبيه اعتمدت تقنية الإسقاط البانورامي التي قدمتها تيانيان، لتمتد إطلالة النوافذ العالية إلى داخل القاعة.",
+          "categoryLabel": "المال والتقنية",
+          "alt": "ضوء أخضر يملأ قاعة الولائم في فندق ريجنت تايبيه فوق موائد العشاء",
+          "credit": "مصدر الصورة · CommonWealth Magazine"
+        }
+      },
+      "id": "regent",
+      "priority": 1
+    },
+    {
       "category": "life",
       "date": "2021-09-17",
       "image": "/assets/press-linkou-editorial.webp",
@@ -38,7 +77,7 @@ window.TianYenPress = {
         }
       },
       "id": "linkou",
-      "priority": 1
+      "priority": 2
     },
     {
       "id": "leap",
@@ -47,7 +86,7 @@ window.TianYenPress = {
       "date": "2026-09-02",
       "url": "https://tafaol.sa/146295/",
       "featured": true,
-      "priority": 2,
+      "priority": 3,
       "related": [
         {
           "url": "https://news-ajel.com/ar/saudi/taiwan-excellence-at-leap-2026-taiwanese-innovations-shaping-the-future-of-ai",
@@ -98,45 +137,6 @@ window.TianYenPress = {
           "credit": "مصدر الصورة · تيانيان"
         }
       }
-    },
-    {
-      "category": "biz",
-      "date": "2024-12-13",
-      "image": "/assets/press-regent-editorial.webp",
-      "url": "https://www.cw.com.tw/article/5133223",
-      "featured": true,
-      "translations": {
-        "zh-Hant": {
-          "media": "天下雜誌",
-          "title": "台北晶華酒店，把窗外景色帶進宴會廳",
-          "excerpt": "報導指出，台北晶華酒店宴會廳透過天衍互動提供的環景投影技術，將挑高的窗景延伸至室內。",
-          "categoryLabel": "財經與科技",
-          "alt": "台北晶華酒店宴會桌旁，綠色光影從牆面延伸到天花板",
-          "credit": "圖源／天下雜誌",
-          "phrases": [
-            "台北晶華酒店，",
-            "把窗外景色帶進宴會廳"
-          ]
-        },
-        "en": {
-          "media": "CommonWealth Magazine",
-          "title": "Panoramic projections bring the outdoors into Regent Taipei",
-          "excerpt": "The article notes that the Regent Taipei ballroom used panoramic projection technology provided by TianYen to extend its tall window views indoors.",
-          "categoryLabel": "Business & technology",
-          "alt": "Green light fills the Regent Taipei ballroom above the dining tables",
-          "credit": "Image · CommonWealth Magazine"
-        },
-        "ar": {
-          "media": "CommonWealth Magazine",
-          "title": "إطلالة بانورامية تمتدّ إلى داخل قاعة ريجنت تايبيه",
-          "excerpt": "تشير المادة إلى أن قاعة الولائم في فندق ريجنت تايبيه اعتمدت تقنية الإسقاط البانورامي التي قدمتها تيانيان، لتمتد إطلالة النوافذ العالية إلى داخل القاعة.",
-          "categoryLabel": "المال والتقنية",
-          "alt": "ضوء أخضر يملأ قاعة الولائم في فندق ريجنت تايبيه فوق موائد العشاء",
-          "credit": "مصدر الصورة · CommonWealth Magazine"
-        }
-      },
-      "id": "regent",
-      "priority": 3
     },
     {
       "category": "life",
