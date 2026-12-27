@@ -356,3 +356,8 @@ html:lang(en) .lead .go{gap:12px}
   html:lang(en) .eyebrow{font-size:12px}
   html:lang(en) .eyebrow:before{width:18px}
 }
+
+/* ZH logo subtitle: 天衍互動 X 天衍光藝 */
+html:lang(zh-Hant) a.logo{flex-shrink:0}
+html:lang(zh-Hant) a.logo small{white-space:nowrap}
+@media (max-width:580px){html:lang(zh-Hant) a.logo small{letter-spacing:.12em}}
