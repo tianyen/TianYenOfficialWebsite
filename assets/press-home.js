@@ -22,21 +22,40 @@
     heading.id = 'press-title';
     wrap.append(heading);
     const grid = element('div', '', 'press-home-grid');
-    for (const item of data.items.filter(item => item.featured)) {
+    const featured = data.items.filter(item => item.featured).sort((a, b) => a.priority - b.priority);
+    function sourceLink(url, name, cls) {
+      const a = element('a', '', cls);
+      a.href = url;
+      a.target = '_blank';
+      a.rel = 'noopener noreferrer';
+      const arrow = element('span', '↗');
+      arrow.setAttribute('aria-hidden', 'true');
+      a.append(element('bdi', name), arrow);
+      return a;
+    }
+    for (const item of featured) {
       const text = item.translations[language] || item.translations['zh-Hant'];
-      const link = element('a', '', 'press-home-card');
-      link.href = item.url;
-      link.target = '_blank';
-      link.rel = 'noopener noreferrer';
+      const card = element('div', '', 'press-home-card');
+      card.dataset.topic = item.id;
       const image = element('img');
-      Object.assign(image, { src: item.image, alt: '', loading: 'lazy', width: 1280, height: 720 });
+      Object.assign(image, { src: item.image, alt: text.alt || '', loading: 'lazy', width: 1280, height: 720 });
       const meta = element('div', '', 'press-home-meta');
       const date = element('time', item.date);
       date.dateTime = item.date;
       date.dir = 'ltr';
-      meta.append(element('bdi', text.media), date);
-      link.append(image, meta, element('h3', text.title), element('p', text.excerpt));
-      grid.append(link);
+      meta.append(element('bdi', text.categoryLabel), date);
+      const outlets = element('div', '', 'press-home-outlets');
+      const first = sourceLink(item.url, text.media, 'press-home-primary');
+      first.setAttribute('aria-label', text.title + ' — ' + text.media);
+      outlets.append(first);
+      if (item.id === 'remice' && item.related?.length) {
+        const cna = item.related[0];
+        outlets.append(sourceLink(cna.url, cna.media[language], 'press-home-secondary'));
+      }
+      const title = element('h3', text.phrases ? '' : text.title);
+      for (const phrase of text.phrases || []) title.append(element('bdi', phrase, 'press-phrase'));
+      card.append(image, meta, title, element('p', text.excerpt), outlets);
+      grid.append(card);
     }
     const all = element('a', locale.all, 'pv-button press-home-all');
     all.href = locale.href;

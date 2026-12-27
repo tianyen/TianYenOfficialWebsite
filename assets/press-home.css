@@ -20,3 +20,19 @@
   .pv-nav>a{padding-block:18px;border-bottom:1px solid var(--rule);font-size:17px}
   .pv-languages{border:0;padding:0;gap:28px;margin-top:12px;font-size:15px}
 }
+
+/* The primary outlet covers its card. Secondary sources stay independent. */
+.press-home-card[data-topic]{position:relative;isolation:isolate;gap:11px;overflow-wrap:anywhere}
+.press-home-card[data-topic] img{display:block;border-radius:2px}
+.press-home-card[data-topic="flames"] img{object-position:50% 82%}
+.press-home-card[data-topic="leap"] img{object-position:50% 66%}
+.press-home-card[data-topic] h3{text-wrap:balance}
+.press-home-card[data-topic] p{margin:0;text-wrap:pretty}
+.press-home-outlets{display:flex;flex-wrap:wrap;align-items:center;gap:0 16px;margin-block-start:auto;border-top:1px solid var(--rule);padding-block-start:6px}
+.press-home-outlets a{display:inline-flex;align-items:center;min-height:44px;gap:6px;text-decoration:none;font-size:14px;color:var(--violet);line-height:1.5}
+.press-home-outlets a:is(:hover,:focus-visible){text-decoration:underline;text-underline-offset:4px}
+.press-home-primary::after{content:"";position:absolute;inset:0;z-index:1}
+.press-home-secondary{position:relative;z-index:2}
+[dir=rtl] .press-home-card[data-topic] p{font-size:16px;line-height:1.8}
+@media(max-width:600px){.press-home-card[data-topic]{gap:9px}.press-home-grid{gap:26px}}
+.press-home-card .press-phrase{display:inline-block;max-width:100%}

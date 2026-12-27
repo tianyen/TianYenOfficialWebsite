@@ -19,3 +19,56 @@
 
 /* Keep the hero CTA text dark: .aside>span:last-child would otherwise lighten it when it is the only child. */
 .lead .aside .go{color:var(--ink)}
+
+/* One story per card, with separate targets for every publication. */
+.lead[data-category],.card[data-category]{position:relative;isolation:isolate;scroll-margin-top:calc(var(--bar) + 12px)}
+.lead h1,.card h3{text-wrap:balance;overflow-wrap:anywhere}
+.lead p,.card p{text-wrap:pretty}
+#remice .wrap{padding-block:clamp(36px,4.4vw,78px)}
+#remice p{margin-block:18px}
+#remice .heroimage img{object-position:42% center}
+[dir=rtl] #remice .heroimage img{object-position:58% center}
+#remice .publication-dates{display:flex;direction:ltr;gap:8px;font-size:14px;color:#c9c1d5;margin-block:18px 12px;font-variant-numeric:tabular-nums}
+[dir=rtl] #remice .publication-dates{justify-content:flex-end}
+#remice .aside{display:flex;gap:10px;align-items:stretch;flex-direction:row;flex-wrap:wrap}
+#remice .go{display:inline-flex;align-items:center;gap:8px;padding:11px 19px;min-height:44px;color:var(--ink);font-size:15px;line-height:1.42}
+#remice .go:not(:hover){background:var(--lilac)}
+#remice .go.secondary{position:relative;z-index:2;color:var(--paper);background:#100f16b3;border:1px solid #9387a2}
+#remice .go.secondary:hover{border-color:var(--paper)}
+.press-actions,.press-related{display:flex;flex-wrap:wrap;align-items:center;gap:0 18px}
+.press-actions{margin-block-start:auto;border-top:1px solid var(--rule);width:100%;padding-block-start:4px}
+.press-cta,.press-other{display:inline-flex;align-items:center;min-height:44px;padding:0;margin:0;gap:6px;font-size:14px;line-height:1.5;font-weight:560}
+.press-cta{color:var(--plum)}
+.press-other{color:var(--m);position:relative;z-index:2}
+.press-primary:after{content:"";position:absolute;inset:0;z-index:1}
+.press-related a:hover,.press-cta:hover{text-decoration:underline;text-underline-offset:4px}
+#remice .press-related{margin-block-start:5px}
+#remice .press-related a{color:#ded3ef}
+#remice a:focus-visible{outline:2px solid #fff;outline-offset:3px}
+#flames .pic img{object-position:50% 82%}
+#leap .pic img{object-position:50% 66%}
+.filters{column-gap:clamp(12px,1.55vw,24px)}
+.row h2{flex-shrink:0}
+.index .row{align-items:baseline}
+@media(min-width:651px){
+ #remice :is(.aside,.press-related){max-width:49%}
+ #remice .heroimage:after{background:linear-gradient(90deg,#050507 0%,#050507eb 14%,transparent 51%)}
+}
+@media(max-width:1000px) and (min-width:651px){
+ #remice .heroimage img{object-position:28% center}
+ [dir=rtl] #remice .heroimage img{object-position:72% center}
+ #remice .go{font-size:14px;padding:9px 13px}
+}
+@media(max-width:650px){
+ #remice .wrap{padding-block:0 25px}
+ #remice .heroimage{height:clamp(190px,56vw,320px)}
+ #remice .heroimage img{object-position:center}
+ #remice .eyebrow{margin-block-end:12px}
+ #remice .go{font-size:14px;padding:9px 14px}
+ #remice .press-related{gap:0 14px}
+ #remice .press-related a{font-size:13px}
+ .filters,html:not(:lang(zh)) .filters{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:0 18px}
+ .filters a,html:not(:lang(zh)) .filters a{display:flex;align-items:center;min-height:44px;font-size:15px;padding-block:8px}
+ .press-actions{gap:0 14px}
+}
+.press-phrase{display:inline-block;max-width:100%}
