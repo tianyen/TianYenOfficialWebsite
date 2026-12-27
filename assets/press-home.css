@@ -1,0 +1,22 @@
+.press-home{background:var(--ink);color:var(--paper);border-block-start:1px solid var(--rule)}
+.press-home h2{margin-block-end:32px}
+.press-home-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+.press-home-card{display:flex;flex-direction:column;gap:13px;min-width:0;text-decoration:none;color:inherit}
+.press-home-card img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.press-home-meta{display:flex;flex-wrap:wrap;gap:5px 14px;font-size:13px;color:var(--violet)}
+.press-home-meta time{color:var(--muted)}
+.press-home-card h3{font-size:clamp(20px,1.65vw,27px);line-height:1.45}
+.press-home-card p{font-size:15px;line-height:1.8;color:var(--muted)}
+.press-home-card:hover h3{color:var(--violet)}
+.press-home-all{display:inline-flex;margin-block-start:34px;max-width:100%}
+.press-home a:focus-visible{outline:2px solid var(--violet);outline-offset:5px}
+@media(max-width:1100px){.press-home-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.press-home-grid{grid-template-columns:1fr;gap:32px}}
+/* The extra navigation item needs the existing collapsible menu sooner. */
+@media(min-width:931px) and (max-width:1200px){
+  .pv-toggle{display:grid;place-items:center;height:44px;width:44px;margin-inline-end:0;order:3}
+  .pv-nav{display:none;position:absolute;inset:100% 0 auto;max-height:calc(100dvh - var(--bar));overflow:auto;background:var(--ink);border-top:1px solid var(--rule);padding:12px var(--gutter) 26px}
+  .pv-nav.is-open{display:grid;gap:0}
+  .pv-nav>a{padding-block:18px;border-bottom:1px solid var(--rule);font-size:17px}
+  .pv-languages{border:0;padding:0;gap:28px;margin-top:12px;font-size:15px}
+}
