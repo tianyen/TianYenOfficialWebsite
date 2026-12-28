@@ -38,7 +38,7 @@
       const card = element('div', '', 'press-home-card');
       card.dataset.topic = item.id;
       const image = element('img');
-      Object.assign(image, { src: item.image, alt: text.alt || '', loading: 'lazy', width: 1280, height: 720 });
+      Object.assign(image, { src: item.image, alt: text.alt || '', loading: 'lazy', decoding: 'async', width: 1280, height: 720 });
       const figure = element('figure', '', 'press-home-picture');
       figure.append(image, element('figcaption', text.credit, 'press-home-credit'));
       const meta = element('div', '', 'press-home-meta');
