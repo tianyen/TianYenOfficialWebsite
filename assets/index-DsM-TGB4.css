@@ -4,3 +4,11 @@
 html:lang(zh-Hant) .brand-lockup,html:lang(zh-Hant) .brand-lockup-type{flex-shrink:0}
 html:lang(zh-Hant) .brand-lockup-chinese{white-space:nowrap}
 @media (max-width:580px){html:lang(zh-Hant) .brand-lockup-chinese{letter-spacing:.12em}}
+
+/* Showreel frame-0 poster layer: sits under the hero <video>, which stays transparent until its first decoded frame. */
+.pv-scene picture.pv-showreel-poster{display:contents}
+.pv-scene .pv-showreel-poster img,.pv-scene img.pv-showreel-poster{display:block;position:absolute;inset-inline-end:0;top:0;width:68%;height:100%;object-fit:cover;animation:none}
+.pv-scene:has(>picture.pv-showreel-poster) video,.pv-scene:has(>img.pv-showreel-poster) video{opacity:0}
+.pv-scene:has(>picture.pv-showreel-poster) video.is-ready,.pv-scene:has(>img.pv-showreel-poster) video.is-ready{opacity:1}
+@media(min-width:761px) and (max-width:1040px){.pv-scene .pv-showreel-poster img,.pv-scene img.pv-showreel-poster{width:57%}}
+@media(max-width:760px){.pv-scene .pv-showreel-poster img,.pv-scene img.pv-showreel-poster{--edge: clamp(0px, (100vw - var(--art) * 1.1) / 2, 44px);width:min(100%,var(--art) * 1.1);inset-inline:0;margin-inline:auto;object-position:50% 38%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 var(--edge),#000 calc(100% - var(--edge)),transparent);mask-image:linear-gradient(90deg,transparent,#000 var(--edge),#000 calc(100% - var(--edge)),transparent)}}
